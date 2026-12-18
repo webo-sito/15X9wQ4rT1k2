@@ -84,11 +84,14 @@ h1{margin:0;font-size:clamp(38px,12vw,54px);font-weight:800;line-height:1.15;col
 @media (min-width:700px){main{max-width:640px;padding-top:56px}.half{min-height:290px}}
 @media (prefers-reduced-motion:reduce){#intro{display:none}*{animation:none!important;transition:none!important}.rise{opacity:1}.cap,.ilogo,.iname,.itag{opacity:1}}
 
-/* codze credit */
-.codze-credit{margin:18px auto 8px;text-align:center;line-height:1.8;font-size:12px;color:#c9c9c9}
-.codze-credit .brand{display:block;font-weight:800;letter-spacing:1.4px;color:#36f0d0;text-shadow:0 0 5px rgba(54,240,208,.75),0 0 14px rgba(54,240,208,.45);font-size:14px}
-.codze-credit a{color:#fff;text-decoration:underline;text-decoration-color:#36f0d0;text-underline-offset:3px;font-weight:700}
-.codze-credit a:active{opacity:.75}
+/* codze credit — prominent branded footer CTA */
+.codze-credit{width:min(92%,440px);margin:28px auto 14px;padding:17px 16px 18px;text-align:center;line-height:1.65;color:#fff;background:linear-gradient(135deg,rgba(15,25,29,.98),rgba(22,38,42,.98));border:1px solid rgba(54,240,208,.72);border-radius:18px;box-shadow:0 0 0 3px rgba(54,240,208,.08),0 8px 26px rgba(0,0,0,.32),0 0 22px rgba(54,240,208,.18)}
+.codze-credit .brand{display:block;font-weight:900;letter-spacing:1.8px;color:#43ffe0;text-shadow:0 0 7px rgba(54,240,208,.9),0 0 18px rgba(54,240,208,.55);font-size:19px;margin-bottom:5px}
+.codze-credit .tagline{display:block;font-size:13px;color:#f4f7f7;margin-bottom:12px;font-weight:600}
+.codze-credit a{display:inline-flex;align-items:center;justify-content:center;min-width:155px;padding:10px 24px;border-radius:999px;background:linear-gradient(135deg,#48f2d7,#14bda9);color:#071a18;text-decoration:none;font-size:15px;font-weight:900;letter-spacing:.2px;box-shadow:0 5px 16px rgba(20,189,169,.35);border:1px solid rgba(255,255,255,.55);transition:transform .18s ease,box-shadow .18s ease}
+.codze-credit a:active{transform:scale(.96);box-shadow:0 2px 8px rgba(20,189,169,.25)}
+.codze-credit a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media(max-width:380px){.codze-credit{padding:14px 12px}.codze-credit .brand{font-size:17px}.codze-credit a{font-size:14px}}
 
 </style>
 </head>
@@ -146,7 +149,8 @@ h1{margin:0;font-size:clamp(38px,12vw,54px);font-weight:800;line-height:1.15;col
   </footer>
   <div class="codze-credit">
     <span class="brand">Powered by codze™</span>
-    <span>To create your own card Just click <a href="https://wa.me/201066588483" target="_blank" rel="noopener noreferrer">here</a></span>
+    <span class="tagline">عايز كارت NFC احترافي لمحلّك؟</span>
+    <a href="https://wa.me/201066588483?text=عايز%20أعمل%20كارت%20NFC%20زي%20ده" target="_blank" rel="noopener noreferrer" aria-label="اضغط هنا للتواصل مع codze على واتساب">اضغط هنا وابدأ كارتك</a>
   </div>
   <p class="cp">&copy; <span id="yr">2025</span> EL MALLAH PHARMACY</p>
 </main>
